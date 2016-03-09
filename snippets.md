@@ -20,6 +20,7 @@ in `matlab`:
 
 Caffe has(had) a cap on the size of a single HDF5 file. The workaround is to split the HDF5 into multiple smaller HDF5 files and list them in the .txt file provided to the HDF5DataLayer.
 `python`:
+
      from iow.to_hdf5 import split_hdf5
      fpath_src = '~/data/data_train.h5'
      paths = split_hdf5(fpath_src, '~/data/split/')
