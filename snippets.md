@@ -21,7 +21,7 @@ twoears2hdf5(fpath_src, dir_dst);
 
 in `python`:
 ```python
-from datasets.balance_hdf5 import save_balanced_class_count_hdf5 
+from nideep.datasets.balance_hdf5 import save_balanced_class_count_hdf5 
 # train set:
 fpath_src = './data/data_train.h5'
 fpath_dst = './data/bal/data_train.h5' # parent directory must exist
@@ -35,7 +35,7 @@ Caffe has(had) a cap on the size of a single HDF5 file. The workaround is to spl
 
 in `python`:
 ```python
-from iow.to_hdf5 import split_hdf5
+from nideep.iow.to_hdf5 import split_hdf5
 fpath_src = './data/data_train.h5'
 paths = split_hdf5(fpath_src, './data/split/')
 # ...create a txt file in which each line contains the absolute path of each new smaller HDF5
